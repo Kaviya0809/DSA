@@ -1,0 +1,25 @@
+package Week02.basicPatterns;
+
+import java.util.Scanner;
+
+/*
+Input:
+n = 4
+Expected output:
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+ */
+public class Pattern2 {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        int n = in.nextInt();
+        for(int i=1; i<=n; i++){
+            for(int j=1; j<=n; j++){
+                System.out.print(j+ " ");
+            }
+            System.out.println();
+        }
+    }
+}
